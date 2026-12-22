@@ -1,5 +1,0 @@
-streamlit
-scikit-learn==X.Y.Z
-nltk
-pandas
-joblib
